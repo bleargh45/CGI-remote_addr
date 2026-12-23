@@ -1,6 +1,8 @@
 Revision history for Perl extension CGI::remote_addr
 
 {{$NEXT}}
+    - CI now calls the shared "dzil-ci.yml" workflow from dzil-github-actions,
+      instead of carrying its own copy.
 
 0.03      2021-02-15 10:09:27-08:00 America/Vancouver
     - Switch to Dist::Zilla for release management
